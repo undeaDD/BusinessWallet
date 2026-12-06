@@ -88,3 +88,10 @@ fastlane/test_output
 # https://github.com/johnno1962/injectionforxcode
 
 iOSInjectionProject/
+
+# Signing keys / certificates
+*.pem
+*.p12
+*.p8
+*.key
+functions/functions/keys/
